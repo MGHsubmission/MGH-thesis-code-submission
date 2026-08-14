@@ -9,8 +9,6 @@ fitting with the synthetic demonstration dataset.
 - `install_dependencies.R` - installation of required R packages and optional
   installation of CmdStan 2.38.0.
 - `software_versions.csv` - software versions used when the package was assembled.
-- `runable.Rproj` - RStudio project file; command-line execution does
-  not depend on it.
 
 ## Inputs
 
