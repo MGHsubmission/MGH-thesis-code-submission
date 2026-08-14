@@ -2,7 +2,7 @@
 
 Candidate number: 1101786  
 
-Thesis title: Quantifying the longitudinal associations of different antibiotic treatments on carriage dynamic of Extended-Spectrum Beta-lactamase (ESBL) genes in adults with ventilator-associated pneumonia
+Thesis title: Quantifying the longitudinal associations of different antibiotic treatments on carriage dynamic of extended-spectrum beta-lactamase (ESBL) genes in adults with ventilator-associated pneumonia
 
 MSc Modelling for Global Health, University of Oxford, 2025-26
 
