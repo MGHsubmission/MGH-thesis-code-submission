@@ -1,9 +1,10 @@
 # MGH thesis runnable code package
 
 Candidate number: 1101786  
+Thesis title: Quantifying the longitudinal associations of different antibiotic treatments on carriage dynamic of Extended-Spectrum Beta-lactamase (ESBL) genes in adults with ventilator-associated pneumonia
 MSc Modelling for Global Health, University of Oxford, 2025-26
 
-This folder demonstrates that the model-preparation and Bayesian fitting code
+This is a demonstration of the data preparation and model fitting code
 for the thesis can run from a self-contained project. It is not intended to
 reproduce the exact numerical estimates in the submitted thesis because the
 original research dataset is confidential and is not distributed here.
