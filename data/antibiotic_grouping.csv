@@ -1,0 +1,59 @@
+original_antibiotic,normalized_antibiotic,source_class,patients_exposed,exposure_days,recommended_group,fallback_collapsed_group,model_note
+cefazolin,cefazolin,1st-generation cephalosporin,103,1035,Narrow/older beta-lactams,Narrow/older beta-lactams,Include
+cephalexin,cephalexin,1st-generation cephalosporin,3,16,Narrow/older beta-lactams,Narrow/older beta-lactams,Include
+cefuroxime,cefuroxime,2nd-generation cephalosporin,1,3,Narrow/older beta-lactams,Narrow/older beta-lactams,Include
+ceftazidime,ceftazidime,3rd-generation cephalosporin,111,961,Extended-spectrum cephalosporins,Extended-spectrum cephalosporins +/- BLI,Include
+ceftriaxone,ceftriaxone,3rd-generation cephalosporin,71,498,Extended-spectrum cephalosporins,Extended-spectrum cephalosporins +/- BLI,Include
+cefoperazone,cefoperazone,3rd-generation cephalosporin,0,0,Extended-spectrum cephalosporins,Extended-spectrum cephalosporins +/- BLI,Zero exposure; keep in dictionary but exclude from exposure model
+cefotaxime,cefotaxime,3rd-generation cephalosporin,0,0,Extended-spectrum cephalosporins,Extended-spectrum cephalosporins +/- BLI,Zero exposure; keep in dictionary but exclude from exposure model
+cefpodoxime,cefpodoxime,3rd-generation cephalosporin,0,0,Extended-spectrum cephalosporins,Extended-spectrum cephalosporins +/- BLI,Zero exposure; keep in dictionary but exclude from exposure model
+cefoperazone/sulbactam,cefoperazone/sulbactam,3rd-generation cephalosporin + beta-lactamase inhibitor,110,2139,Broad beta-lactam/BLI,Extended-spectrum cephalosporins +/- BLI,Include
+ceftazidime/avibactam,ceftazidime/avibactam,3rd-generation cephalosporin + beta-lactamase inhibitor,1,16,Broad beta-lactam/BLI,Extended-spectrum cephalosporins +/- BLI,Very sparse; combine with broad beta-lactam/BLI or extended cephalosporin/BLI
+cefepime,cefepime,4th-generation cephalosporin,13,89,Extended-spectrum cephalosporins,Extended-spectrum cephalosporins +/- BLI,Include
+ceftaroline,ceftaroline,5th-generation / advanced-generation cephalosporin,1,7,Extended-spectrum cephalosporins,Extended-spectrum cephalosporins +/- BLI,Very sparse; combine
+amikacin,amikacin,Aminoglycoside,37,653,Aminoglycosides,Aminoglycosides,Include
+gentamicin,gentamicin,Aminoglycoside,11,108,Aminoglycosides,Aminoglycosides,Include
+netilmicin,netilmicin,Aminoglycoside,5,59,Aminoglycosides,Aminoglycosides,Include
+streptomycin,streptomycin,Aminoglycoside,1,23,Aminoglycosides,Aminoglycosides,Very sparse but same mechanism class
+ampicillin,ampicillin,Aminopenicillin,6,30,Narrow/older beta-lactams,Narrow/older beta-lactams,Include
+amoxicillin,amoxicillin,Aminopenicillin,5,22,Narrow/older beta-lactams,Narrow/older beta-lactams,Include
+amoxicillin/clavulanic acid,amoxicillin/clavulanic acid,Aminopenicillin + beta-lactamase inhibitor,65,555,Narrow/older beta-lactams,Narrow/older beta-lactams,Include
+ampicillin/sulbactam,ampicillin/sulbactam,Aminopenicillin + beta-lactamase inhibitor,18,175,Narrow/older beta-lactams,Narrow/older beta-lactams,Include
+cloxacillin,cloxacillin,Anti-staphylococcal penicillin,8,100,Narrow/older beta-lactams,Narrow/older beta-lactams,Include
+dicloxacillin,dicloxacillin,Anti-staphylococcal penicillin,4,84,Narrow/older beta-lactams,Narrow/older beta-lactams,Include
+flucloxacillin,flucloxacillin,Anti-staphylococcal penicillin,0,0,Narrow/older beta-lactams,Narrow/older beta-lactams,Zero exposure; keep in dictionary but exclude from exposure model
+sulbactam,sulbactam,Beta-lactamase inhibitor only,1,6,Other/sparse agents,Other/sparse agents,BLI-only exposure; check whether this is a recording artifact
+tazobactam,tazobactam,Beta-lactamase inhibitor only,0,0,Other/sparse agents,Other/sparse agents,Zero exposure; keep in dictionary but exclude from exposure model
+meropenem,meropenem,Carbapenem,143,2326,Carbapenems,Carbapenems,Include
+imipenem,imipenem,Carbapenem,72,920,Carbapenems,Carbapenems,Include
+ertapenem,ertapenem,Carbapenem,7,47,Carbapenems,Carbapenems,Include
+imipenem/cilastin,imipenem/cilastatin,Carbapenem + dehydropeptidase inhibitor,1,22,Carbapenems,Carbapenems,Correct spelling to imipenem/cilastatin; include with carbapenems
+cefoxitin,cefoxitin,Cephamycin / 2nd-generation cephalosporin-related,0,0,Narrow/older beta-lactams,Narrow/older beta-lactams,Zero exposure; keep in dictionary but exclude from exposure model
+ciprofloxacin,ciprofloxacin,Fluoroquinolone,30,340,Fluoroquinolones,Fluoroquinolones,Include
+levofloxacin,levofloxacin,Fluoroquinolone,29,266,Fluoroquinolones,Fluoroquinolones,Include
+moxifloxacin,moxifloxacin,Fluoroquinolone,2,34,Fluoroquinolones,Fluoroquinolones,Include
+norfloxacin,norfloxacin,Fluoroquinolone,2,37,Fluoroquinolones,Fluoroquinolones,Include
+sitafloxacin,sitafloxacin,Fluoroquinolone,2,20,Fluoroquinolones,Fluoroquinolones,Include
+ofloxacin,ofloxacin,Fluoroquinolone,1,1,Fluoroquinolones,Fluoroquinolones,Very sparse but same mechanism class
+trimethoprim/sulfamethoxazole,trimethoprim/sulfamethoxazole,Folate-pathway inhibitor combination,26,394,Other/sparse agents,Other/sparse agents,Could be separate only if folate-resistance genes are a target outcome
+fosfomycin,fosfomycin,Fosfomycin / phosphonic acid derivative,19,246,Other/sparse agents,Other/sparse agents,Could be separate only if fosfomycin-resistance genes are a target outcome
+fusidic acid,fusidic acid,Fusidane,1,2,Other/sparse agents,Other/sparse agents,Very sparse; combine
+vancomycin,vancomycin,Glycopeptide,67,674,Glycopeptide/oxazolidinone anti-Gram-positive agents,Glycopeptide/oxazolidinone anti-Gram-positive agents,Include
+teicoplanin,teicoplanin,Glycopeptide,0,0,Glycopeptide/oxazolidinone anti-Gram-positive agents,Glycopeptide/oxazolidinone anti-Gram-positive agents,Zero exposure; keep in dictionary but exclude from exposure model
+tigecycline,tigecycline,Glycylcycline,36,406,Tetracycline/glycylcycline,Tetracycline/glycylcycline,Include
+clindamycin,clindamycin,Lincosamide,57,406,Lincosamide/nitroimidazole gut-active agents,Macrolide/lincosamide/nitroimidazole gut-active agents,Include
+azithromycin,azithromycin,Macrolide,33,108,Macrolides,Macrolide/lincosamide/nitroimidazole gut-active agents,Include
+clarithromycin,clarithromycin,Macrolide,4,14,Macrolides,Macrolide/lincosamide/nitroimidazole gut-active agents,Include
+erythromycin,erythromycin,Macrolide,3,19,Macrolides,Macrolide/lincosamide/nitroimidazole gut-active agents,Include
+roxithromycin,roxithromycin,Macrolide,2,14,Macrolides,Macrolide/lincosamide/nitroimidazole gut-active agents,Include
+penicillin,penicillin,Natural penicillin,2,22,Narrow/older beta-lactams,Narrow/older beta-lactams,Include
+benzylpenicillin,benzylpenicillin,Natural penicillin,1,1,Narrow/older beta-lactams,Narrow/older beta-lactams,Very sparse but same mechanism class
+nitrofurantoin,nitrofurantoin,Nitrofuran,1,8,Other/sparse agents,Other/sparse agents,Very sparse; combine
+metrodinazole,metronidazole,Nitroimidazole,24,314,Lincosamide/nitroimidazole gut-active agents,Macrolide/lincosamide/nitroimidazole gut-active agents,Correct spelling to metronidazole
+linezolid,linezolid,Oxazolidinone,3,42,Glycopeptide/oxazolidinone anti-Gram-positive agents,Glycopeptide/oxazolidinone anti-Gram-positive agents,Very sparse but anti-Gram-positive/reserve class
+colistin,colistin,Polymyxin,89,2010,Polymyxins,Polymyxins,Include
+polymyxin b,polymyxin B,Polymyxin,0,0,Polymyxins,Polymyxins,Zero exposure; keep in dictionary but exclude from exposure model
+rifaximin,rifaximin,Rifamycin,0,0,Other/sparse agents,Other/sparse agents,Zero exposure; keep in dictionary but exclude from exposure model
+doxycycline,doxycycline,Tetracycline-class antibiotic,7,82,Tetracycline/glycylcycline,Tetracycline/glycylcycline,Include
+tetracycline,tetracycline,Tetracycline-class antibiotic,1,8,Tetracycline/glycylcycline,Tetracycline/glycylcycline,Very sparse but same mechanism class
+piperacillin/tazobactam,piperacillin/tazobactam,Ureidopenicillin + beta-lactamase inhibitor,131,1355,Broad beta-lactam/BLI,Broad beta-lactam/BLI,Include
